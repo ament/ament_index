@@ -31,12 +31,7 @@
 
 std::string generate_subfolder_path(std::string subfolder)
 {
-  // Get base path of this file
-  std::string base_path = __FILE__;
-  const std::string filename = "utest.cpp";
-  base_path = base_path.substr(0, base_path.length() - filename.length() - 1);
-  // Generate the base path of the subfolder in this directory
-  return base_path + "/" + subfolder;
+  return std::string(AMENT_INDEX_CPP_TEST_DIR) + "/" + subfolder;
 }
 
 void set_ament_prefix_path(std::list<std::string> subfolders)
