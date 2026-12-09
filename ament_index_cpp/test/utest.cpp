@@ -29,6 +29,10 @@
 #include "ament_index_cpp/get_search_paths.hpp"
 #include "ament_index_cpp/has_resource.hpp"
 
+#ifndef AMENT_INDEX_CPP_TEST_DIR
+#error "AMENT_INDEX_CPP_TEST_DIR must be defined by the build"
+#endif
+
 std::string generate_subfolder_path(std::string subfolder)
 {
   return std::string(AMENT_INDEX_CPP_TEST_DIR) + "/" + subfolder;
