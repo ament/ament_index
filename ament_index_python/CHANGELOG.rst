@@ -2,8 +2,8 @@
 Changelog for package ament_index_python
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+1.14.3 (2026-12-11)
+-------------------
 * Add in a python3-argcomplete dependency. (`#127 <https://github.com/ament/ament_index/issues/127>`_)
   It is imported by ament_index_python/cli.py, so it
   should be declared as an exec_depend.

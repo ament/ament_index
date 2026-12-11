@@ -2,8 +2,8 @@
 Changelog for package ament_index_cpp
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+1.14.3 (2026-12-11)
+-------------------
 * Use the SPDX identifier Apache-2.0 in license declarations (`#126 <https://github.com/ament/ament_index/issues/126>`_)
   The <license> tags in package.xml and the license= fields in setup.py
   spelled the license as prose ("Apache License 2.0", "Apache License,
