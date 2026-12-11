@@ -2,6 +2,20 @@
 Changelog for package ament_index_python
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Add in a python3-argcomplete dependency. (`#127 <https://github.com/ament/ament_index/issues/127>`_)
+  It is imported by ament_index_python/cli.py, so it
+  should be declared as an exec_depend.
+* Use the SPDX identifier Apache-2.0 in license declarations (`#126 <https://github.com/ament/ament_index/issues/126>`_)
+  The <license> tags in package.xml and the license= fields in setup.py
+  spelled the license as prose ("Apache License 2.0", "Apache License,
+  Version 2.0", "Apache 2.0"). Use the SPDX identifier instead so the
+  declaration can be matched mechanically. The license itself does not
+  change.
+  Assisted-by: Claude Code:claude-opus-5 [git, gh]
+* Contributors: Chris Lalancette, Michael Carroll
+
 1.14.2 (2026-07-17)
 -------------------
 * [ament_index_python] Enforce ` --ament-strict` (`#113 <https://github.com/ament/ament_index/issues/113>`_)
