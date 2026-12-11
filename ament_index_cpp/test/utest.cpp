@@ -29,14 +29,13 @@
 #include "ament_index_cpp/get_search_paths.hpp"
 #include "ament_index_cpp/has_resource.hpp"
 
+#ifndef AMENT_INDEX_CPP_TEST_DIR
+#error "AMENT_INDEX_CPP_TEST_DIR must be defined by the build"
+#endif
+
 std::string generate_subfolder_path(std::string subfolder)
 {
-  // Get base path of this file
-  std::string base_path = __FILE__;
-  const std::string filename = "utest.cpp";
-  base_path = base_path.substr(0, base_path.length() - filename.length() - 1);
-  // Generate the base path of the subfolder in this directory
-  return base_path + "/" + subfolder;
+  return std::string(AMENT_INDEX_CPP_TEST_DIR) + "/" + subfolder;
 }
 
 void set_ament_prefix_path(std::list<std::string> subfolders)

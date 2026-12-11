@@ -43,6 +43,8 @@ if(BUILD_TESTING)
 
   ament_add_gtest(${PROJECT_NAME}_utest test/utest.cpp)
   if(TARGET ${PROJECT_NAME}_utest)
+    target_compile_definitions(${PROJECT_NAME}_utest PRIVATE
+      AMENT_INDEX_CPP_TEST_DIR="${CMAKE_CURRENT_SOURCE_DIR}/test")
     target_include_directories(${PROJECT_NAME}_utest PUBLIC include)
     target_link_libraries(${PROJECT_NAME}_utest ${PROJECT_NAME})
   endif()
